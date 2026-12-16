@@ -1,0 +1,2752 @@
+[
+ {
+  "area": "AT · Ellmau / Söll",
+  "cc": "AT",
+  "lifts": 122,
+  "uncovered": 70,
+  "towns": [
+   {
+    "name": "Ellmau",
+    "country": "Austria",
+    "lat": 47.5136972,
+    "lng": 12.3024747
+   },
+   {
+    "name": "Söll",
+    "country": "Austria",
+    "lat": 47.5037676,
+    "lng": 12.1914903
+   },
+   {
+    "name": "Brixen im Thale",
+    "country": "Austria",
+    "lat": 47.4494684,
+    "lng": 12.2494696
+   },
+   {
+    "name": "Kitzbühel",
+    "country": "Austria",
+    "lat": 47.4463585,
+    "lng": 12.3911473
+   },
+   {
+    "name": "Aschau",
+    "country": "Austria",
+    "lat": 47.3823834,
+    "lng": 12.3104712
+   },
+   {
+    "name": "St. Johann in Tirol",
+    "country": "Austria",
+    "lat": 47.5224141,
+    "lng": 12.4286809
+   }
+  ]
+ },
+ {
+  "area": "AT · St. Christoph / Lech",
+  "cc": "AT",
+  "lifts": 83,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "St. Christoph",
+    "country": "Austria",
+    "lat": 47.127712,
+    "lng": 10.2135362
+   },
+   {
+    "name": "Lech",
+    "country": "Austria",
+    "lat": 47.2091173,
+    "lng": 10.1401259
+   },
+   {
+    "name": "Zürs",
+    "country": "Austria",
+    "lat": 47.17122,
+    "lng": 10.1631739
+   },
+   {
+    "name": "St. Anton am Arlberg",
+    "country": "Austria",
+    "lat": 47.1288996,
+    "lng": 10.2663669
+   },
+   {
+    "name": "Schröcken",
+    "country": "Austria",
+    "lat": 47.2579216,
+    "lng": 10.092535
+   },
+   {
+    "name": "Warth",
+    "country": "Austria",
+    "lat": 47.2581667,
+    "lng": 10.1833481
+   }
+  ]
+ },
+ {
+  "area": "AT · Hinterglemm / Fieberbrunn",
+  "cc": "AT",
+  "lifts": 72,
+  "uncovered": 17,
+  "towns": [
+   {
+    "name": "Hinterglemm",
+    "country": "Austria",
+    "lat": 47.378973,
+    "lng": 12.5971959
+   },
+   {
+    "name": "Fieberbrunn",
+    "country": "Austria",
+    "lat": 47.4762087,
+    "lng": 12.5454618
+   },
+   {
+    "name": "Rain",
+    "country": "Austria",
+    "lat": 47.4350818,
+    "lng": 12.7349579
+   },
+   {
+    "name": "Saalbach",
+    "country": "Austria",
+    "lat": 47.3914586,
+    "lng": 12.6364473
+   }
+  ]
+ },
+ {
+  "area": "AT · Flachau / Wagrain",
+  "cc": "AT",
+  "lifts": 60,
+  "uncovered": 24,
+  "towns": [
+   {
+    "name": "Flachau",
+    "country": "Austria",
+    "lat": 47.3438501,
+    "lng": 13.3922888
+   },
+   {
+    "name": "Wagrain",
+    "country": "Austria",
+    "lat": 47.3336293,
+    "lng": 13.3031532
+   },
+   {
+    "name": "Flachauwinkl",
+    "country": "Austria",
+    "lat": 47.300786,
+    "lng": 13.3966245
+   },
+   {
+    "name": "Kleinarl",
+    "country": "Austria",
+    "lat": 47.2780439,
+    "lng": 13.3193714
+   }
+  ]
+ },
+ {
+  "area": "IT · Madonna di Campiglio / Sant'Antonio di Mavignola",
+  "cc": "IT",
+  "lifts": 54,
+  "uncovered": 12,
+  "towns": [
+   {
+    "name": "Madonna di Campiglio",
+    "country": "Italy",
+    "lat": 46.2269942,
+    "lng": 10.8270157
+   },
+   {
+    "name": "Sant'Antonio di Mavignola",
+    "country": "Italy",
+    "lat": 46.1896057,
+    "lng": 10.7854208
+   },
+   {
+    "name": "Folgarida",
+    "country": "Italy",
+    "lat": 46.3030712,
+    "lng": 10.8656079
+   },
+   {
+    "name": "Mezzana",
+    "country": "Italy",
+    "lat": 46.3173162,
+    "lng": 10.8010074
+   }
+  ]
+ },
+ {
+  "area": "IT · Sestriere / Sauze d'Oulx",
+  "cc": "IT",
+  "lifts": 53,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "Sestriere",
+    "country": "Italy",
+    "lat": 44.9584528,
+    "lng": 6.8786855
+   },
+   {
+    "name": "Sauze d'Oulx",
+    "country": "Italy",
+    "lat": 45.0270271,
+    "lng": 6.8583464
+   },
+   {
+    "name": "Cesana Torinese",
+    "country": "Italy",
+    "lat": 44.9524431,
+    "lng": 6.7906727
+   },
+   {
+    "name": "Claviere",
+    "country": "Italy",
+    "lat": 44.9387991,
+    "lng": 6.7502942
+   }
+  ]
+ },
+ {
+  "area": "AT · Rohrmoos / Haus im Ennstal",
+  "cc": "AT",
+  "lifts": 46,
+  "uncovered": 22,
+  "towns": [
+   {
+    "name": "Rohrmoos",
+    "country": "Austria",
+    "lat": 47.3827215,
+    "lng": 13.6684963
+   },
+   {
+    "name": "Haus im Ennstal",
+    "country": "Austria",
+    "lat": 47.4101896,
+    "lng": 13.767604
+   }
+  ]
+ },
+ {
+  "area": "AT · Königsleiten / Gerlos",
+  "cc": "AT",
+  "lifts": 42,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "Königsleiten",
+    "country": "Austria",
+    "lat": 47.2492675,
+    "lng": 12.1205222
+   },
+   {
+    "name": "Gerlos",
+    "country": "Austria",
+    "lat": 47.2256221,
+    "lng": 12.0345602
+   },
+   {
+    "name": "Rohrberg",
+    "country": "Austria",
+    "lat": 47.2402277,
+    "lng": 11.9115677
+   }
+  ]
+ },
+ {
+  "area": "AT · Persal / Vorderlanersbach",
+  "cc": "AT",
+  "lifts": 41,
+  "uncovered": 15,
+  "towns": [
+   {
+    "name": "Persal",
+    "country": "Austria",
+    "lat": 47.1520467,
+    "lng": 11.8176003
+   },
+   {
+    "name": "Vorderlanersbach",
+    "country": "Austria",
+    "lat": 47.162604,
+    "lng": 11.7451564
+   }
+  ]
+ },
+ {
+  "area": "AT · Fiss",
+  "cc": "AT",
+  "lifts": 37,
+  "uncovered": 18,
+  "towns": [
+   {
+    "name": "Fiss",
+    "country": "Austria",
+    "lat": 47.0571538,
+    "lng": 10.6166175
+   }
+  ]
+ },
+ {
+  "area": "AT · Silbertal / Gortipohl",
+  "cc": "AT",
+  "lifts": 36,
+  "uncovered": 13,
+  "towns": [
+   {
+    "name": "Silbertal",
+    "country": "Austria",
+    "lat": 47.0949582,
+    "lng": 9.9776931
+   },
+   {
+    "name": "Gortipohl",
+    "country": "Austria",
+    "lat": 47.0102323,
+    "lng": 10.0015818
+   },
+   {
+    "name": "St. Gallenkirch",
+    "country": "Austria",
+    "lat": 47.0202245,
+    "lng": 9.9740516
+   }
+  ]
+ },
+ {
+  "area": "IT · Livigno",
+  "cc": "IT",
+  "lifts": 31,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Livigno",
+    "country": "Italy",
+    "lat": 46.5381734,
+    "lng": 10.1359928
+   }
+  ]
+ },
+ {
+  "area": "AT · Sölden",
+  "cc": "AT",
+  "lifts": 30,
+  "uncovered": 13,
+  "towns": [
+   {
+    "name": "Sölden",
+    "country": "Austria",
+    "lat": 46.9666319,
+    "lng": 11.0072845
+   }
+  ]
+ },
+ {
+  "area": "AT · Ischgl",
+  "cc": "AT",
+  "lifts": 28,
+  "uncovered": 20,
+  "towns": [
+   {
+    "name": "Ischgl",
+    "country": "Austria",
+    "lat": 47.0120228,
+    "lng": 10.2913166
+   }
+  ]
+ },
+ {
+  "area": "AT · Hochfügen / Kaltenbach",
+  "cc": "AT",
+  "lifts": 28,
+  "uncovered": 13,
+  "towns": [
+   {
+    "name": "Hochfügen",
+    "country": "Austria",
+    "lat": 47.2695579,
+    "lng": 11.7762159
+   },
+   {
+    "name": "Kaltenbach",
+    "country": "Austria",
+    "lat": 47.290809,
+    "lng": 11.8743861
+   }
+  ]
+ },
+ {
+  "area": "AT · Höfl-Zachhof / Maria Alm am Steinernen Meer",
+  "cc": "AT",
+  "lifts": 28,
+  "uncovered": 9,
+  "towns": [
+   {
+    "name": "Höfl-Zachhof",
+    "country": "Austria",
+    "lat": 47.3856532,
+    "lng": 13.0121164
+   },
+   {
+    "name": "Maria Alm am Steinernen Meer",
+    "country": "Austria",
+    "lat": 47.4053277,
+    "lng": 12.9027126
+   }
+  ]
+ },
+ {
+  "area": "AT · Obertauern",
+  "cc": "AT",
+  "lifts": 27,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Obertauern",
+    "country": "Austria",
+    "lat": 47.2494362,
+    "lng": 13.5569603
+   }
+  ]
+ },
+ {
+  "area": "IT · Ponte di Legno",
+  "cc": "IT",
+  "lifts": 27,
+  "uncovered": 16,
+  "towns": [
+   {
+    "name": "Ponte di Legno",
+    "country": "Italy",
+    "lat": 46.258603,
+    "lng": 10.508662
+   }
+  ]
+ },
+ {
+  "area": "IT · Roccaraso",
+  "cc": "IT",
+  "lifts": 27,
+  "uncovered": 24,
+  "towns": [
+   {
+    "name": "Roccaraso",
+    "country": "Italy",
+    "lat": 41.8502606,
+    "lng": 14.0782574
+   }
+  ]
+ },
+ {
+  "area": "AT · Zell am See / Viehhofen",
+  "cc": "AT",
+  "lifts": 25,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "Zell am See",
+    "country": "Austria",
+    "lat": 47.3239636,
+    "lng": 12.7963165
+   },
+   {
+    "name": "Viehhofen",
+    "country": "Austria",
+    "lat": 47.3662876,
+    "lng": 12.7357884
+   }
+  ]
+ },
+ {
+  "area": "AT · Kaprun",
+  "cc": "AT",
+  "lifts": 24,
+  "uncovered": 17,
+  "towns": [
+   {
+    "name": "Kaprun",
+    "country": "Austria",
+    "lat": 47.2713898,
+    "lng": 12.7573679
+   }
+  ]
+ },
+ {
+  "area": "AT · Obergurgl",
+  "cc": "AT",
+  "lifts": 24,
+  "uncovered": 10,
+  "towns": [
+   {
+    "name": "Obergurgl",
+    "country": "Austria",
+    "lat": 46.8711626,
+    "lng": 11.0282497
+   }
+  ]
+ },
+ {
+  "area": "AT · Hirschegg",
+  "cc": "AT",
+  "lifts": 23,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Hirschegg",
+    "country": "Austria",
+    "lat": 47.342668,
+    "lng": 10.167689
+   }
+  ]
+ },
+ {
+  "area": "IT · Folgaria / Lastebasse",
+  "cc": "IT",
+  "lifts": 23,
+  "uncovered": 12,
+  "towns": [
+   {
+    "name": "Folgaria",
+    "country": "Italy",
+    "lat": 45.9149727,
+    "lng": 11.173015
+   },
+   {
+    "name": "Lastebasse",
+    "country": "Italy",
+    "lat": 45.9148346,
+    "lng": 11.2739093
+   }
+  ]
+ },
+ {
+  "area": "AT · Hintertux",
+  "cc": "AT",
+  "lifts": 22,
+  "uncovered": 13,
+  "towns": [
+   {
+    "name": "Hintertux",
+    "country": "Austria",
+    "lat": 47.1150202,
+    "lng": 11.6824994
+   }
+  ]
+ },
+ {
+  "area": "IT · Breuil-Cervinia / Valtournenche",
+  "cc": "IT",
+  "lifts": 22,
+  "uncovered": 10,
+  "towns": [
+   {
+    "name": "Breuil-Cervinia",
+    "country": "Italy",
+    "lat": 45.9356034,
+    "lng": 7.6304397
+   },
+   {
+    "name": "Valtournenche",
+    "country": "Italy",
+    "lat": 45.8769793,
+    "lng": 7.622792
+   }
+  ]
+ },
+ {
+  "area": "AT · Bach / Sankt Oswald",
+  "cc": "AT",
+  "lifts": 22,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Bach",
+    "country": "Austria",
+    "lat": 46.8145881,
+    "lng": 13.7766111
+   },
+   {
+    "name": "Sankt Oswald",
+    "country": "Austria",
+    "lat": 46.8374742,
+    "lng": 13.7623298
+   }
+  ]
+ },
+ {
+  "area": "IT · Champoluc / Alagna Valsesia",
+  "cc": "IT",
+  "lifts": 22,
+  "uncovered": 12,
+  "towns": [
+   {
+    "name": "Champoluc",
+    "country": "Italy",
+    "lat": 45.8316385,
+    "lng": 7.7259957
+   },
+   {
+    "name": "Alagna Valsesia",
+    "country": "Italy",
+    "lat": 45.8512107,
+    "lng": 7.9371767
+   }
+  ]
+ },
+ {
+  "area": "AT · Schlanitzen",
+  "cc": "AT",
+  "lifts": 21,
+  "uncovered": 17,
+  "towns": [
+   {
+    "name": "Schlanitzen",
+    "country": "Austria",
+    "lat": 46.6030838,
+    "lng": 13.2803027
+   }
+  ]
+ },
+ {
+  "area": "AT · Damüls / Mellau",
+  "cc": "AT",
+  "lifts": 21,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Damüls",
+    "country": "Austria",
+    "lat": 47.280449,
+    "lng": 9.890958
+   },
+   {
+    "name": "Mellau",
+    "country": "Austria",
+    "lat": 47.3499764,
+    "lng": 9.8811896
+   }
+  ]
+ },
+ {
+  "area": "AT · Bad Gastein / Vorderschneeberg",
+  "cc": "AT",
+  "lifts": 20,
+  "uncovered": 6,
+  "towns": [
+   {
+    "name": "Bad Gastein",
+    "country": "Austria",
+    "lat": 47.1145001,
+    "lng": 13.1352414
+   },
+   {
+    "name": "Vorderschneeberg",
+    "country": "Austria",
+    "lat": 47.1416751,
+    "lng": 13.1119491
+   }
+  ]
+ },
+ {
+  "area": "AT · Alpbach / Thierbach",
+  "cc": "AT",
+  "lifts": 20,
+  "uncovered": 7,
+  "towns": [
+   {
+    "name": "Alpbach",
+    "country": "Austria",
+    "lat": 47.398816,
+    "lng": 11.9434513
+   },
+   {
+    "name": "Thierbach",
+    "country": "Austria",
+    "lat": 47.4228231,
+    "lng": 11.989967
+   }
+  ]
+ },
+ {
+  "area": "AT · Seefeld in Tirol",
+  "cc": "AT",
+  "lifts": 20,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Seefeld in Tirol",
+    "country": "Austria",
+    "lat": 47.3289241,
+    "lng": 11.1867187
+   }
+  ]
+ },
+ {
+  "area": "AT · Großarl / Dorfgastein",
+  "cc": "AT",
+  "lifts": 19,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Großarl",
+    "country": "Austria",
+    "lat": 47.2374042,
+    "lng": 13.2013974
+   },
+   {
+    "name": "Dorfgastein",
+    "country": "Austria",
+    "lat": 47.2418802,
+    "lng": 13.1059603
+   }
+  ]
+ },
+ {
+  "area": "IT · Courmayeur",
+  "cc": "IT",
+  "lifts": 19,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "Courmayeur",
+    "country": "Italy",
+    "lat": 45.7874248,
+    "lng": 6.9730618
+   }
+  ]
+ },
+ {
+  "area": "AT · Gseng / Annaberg im Lammertal",
+  "cc": "AT",
+  "lifts": 18,
+  "uncovered": 9,
+  "towns": [
+   {
+    "name": "Gseng",
+    "country": "Austria",
+    "lat": 47.584251,
+    "lng": 13.453993
+   },
+   {
+    "name": "Annaberg im Lammertal",
+    "country": "Austria",
+    "lat": 47.5167,
+    "lng": 13.4333333
+   }
+  ]
+ },
+ {
+  "area": "IT · Artesina / Frabosa Soprana",
+  "cc": "IT",
+  "lifts": 18,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Artesina",
+    "country": "Italy",
+    "lat": 44.2475017,
+    "lng": 7.7555677
+   },
+   {
+    "name": "Frabosa Soprana",
+    "country": "Italy",
+    "lat": 44.2877688,
+    "lng": 7.8065668
+   }
+  ]
+ },
+ {
+  "area": "AT · Neukirchen am Großvenediger",
+  "cc": "AT",
+  "lifts": 18,
+  "uncovered": 13,
+  "towns": [
+   {
+    "name": "Neukirchen am Großvenediger",
+    "country": "Austria",
+    "lat": 47.251607,
+    "lng": 12.2762162
+   }
+  ]
+ },
+ {
+  "area": "AT · Katschberg / Sankt Margarethen im Lungau",
+  "cc": "AT",
+  "lifts": 17,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Katschberg",
+    "country": "Austria",
+    "lat": 47.0591646,
+    "lng": 13.6156975
+   },
+   {
+    "name": "Sankt Margarethen im Lungau",
+    "country": "Austria",
+    "lat": 47.0806102,
+    "lng": 13.6947849
+   }
+  ]
+ },
+ {
+  "area": "IT · La Thuile",
+  "cc": "IT",
+  "lifts": 15,
+  "uncovered": 7,
+  "towns": [
+   {
+    "name": "La Thuile",
+    "country": "Italy",
+    "lat": 45.7162875,
+    "lng": 6.9486119
+   }
+  ]
+ },
+ {
+  "area": "IT · Andalo / Fai della Paganella",
+  "cc": "IT",
+  "lifts": 15,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Andalo",
+    "country": "Italy",
+    "lat": 46.1661363,
+    "lng": 11.003402
+   },
+   {
+    "name": "Fai della Paganella",
+    "country": "Italy",
+    "lat": 46.1793313,
+    "lng": 11.0689304
+   }
+  ]
+ },
+ {
+  "area": "IT · Abetone",
+  "cc": "IT",
+  "lifts": 15,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Abetone",
+    "country": "Italy",
+    "lat": 44.1444997,
+    "lng": 10.6644636
+   }
+  ]
+ },
+ {
+  "area": "AT · Tauplitz",
+  "cc": "AT",
+  "lifts": 14,
+  "uncovered": 11,
+  "towns": [
+   {
+    "name": "Tauplitz",
+    "country": "Austria",
+    "lat": 47.5607088,
+    "lng": 14.0120625
+   }
+  ]
+ },
+ {
+  "area": "AT · Sattendorf",
+  "cc": "AT",
+  "lifts": 14,
+  "uncovered": 6,
+  "towns": [
+   {
+    "name": "Sattendorf",
+    "country": "Austria",
+    "lat": 46.6647092,
+    "lng": 13.9200294
+   }
+  ]
+ },
+ {
+  "area": "AT · Mauterndorf",
+  "cc": "AT",
+  "lifts": 14,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Mauterndorf",
+    "country": "Austria",
+    "lat": 47.1338713,
+    "lng": 13.6797275
+   }
+  ]
+ },
+ {
+  "area": "IT · Tetti Mecci",
+  "cc": "IT",
+  "lifts": 14,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Tetti Mecci",
+    "country": "Italy",
+    "lat": 44.1856633,
+    "lng": 7.5638713
+   }
+  ]
+ },
+ {
+  "area": "AT · Neu Götzens",
+  "cc": "AT",
+  "lifts": 13,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "Neu Götzens",
+    "country": "Austria",
+    "lat": 47.2335149,
+    "lng": 11.3350249
+   }
+  ]
+ },
+ {
+  "area": "AT · Großdorf",
+  "cc": "AT",
+  "lifts": 13,
+  "uncovered": 6,
+  "towns": [
+   {
+    "name": "Großdorf",
+    "country": "Austria",
+    "lat": 47.0085496,
+    "lng": 12.639699
+   }
+  ]
+ },
+ {
+  "area": "AT · Turracher Höhe",
+  "cc": "AT",
+  "lifts": 13,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Turracher Höhe",
+    "country": "Austria",
+    "lat": 46.9154974,
+    "lng": 13.8746649
+   }
+  ]
+ },
+ {
+  "area": "IT · Bardonecchia",
+  "cc": "IT",
+  "lifts": 13,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Bardonecchia",
+    "country": "Italy",
+    "lat": 45.078339,
+    "lng": 6.703205
+   }
+  ]
+ },
+ {
+  "area": "IT · Pila",
+  "cc": "IT",
+  "lifts": 13,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Pila",
+    "country": "Italy",
+    "lat": 45.687269,
+    "lng": 7.3108236
+   }
+  ]
+ },
+ {
+  "area": "IT · Montecreto",
+  "cc": "IT",
+  "lifts": 13,
+  "uncovered": 10,
+  "towns": [
+   {
+    "name": "Montecreto",
+    "country": "Italy",
+    "lat": 44.245955,
+    "lng": 10.717602
+   }
+  ]
+ },
+ {
+  "area": "AT · Heiligenblut",
+  "cc": "AT",
+  "lifts": 12,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Heiligenblut",
+    "country": "Austria",
+    "lat": 47.0385366,
+    "lng": 12.8408209
+   }
+  ]
+ },
+ {
+  "area": "IT · Maso Corto",
+  "cc": "IT",
+  "lifts": 12,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Maso Corto",
+    "country": "Italy",
+    "lat": 46.7565098,
+    "lng": 10.7827459
+   }
+  ]
+ },
+ {
+  "area": "AT · Ochsengarten",
+  "cc": "AT",
+  "lifts": 12,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Ochsengarten",
+    "country": "Austria",
+    "lat": 47.2285378,
+    "lng": 10.9354865
+   }
+  ]
+ },
+ {
+  "area": "AT · Berwang",
+  "cc": "AT",
+  "lifts": 12,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Berwang",
+    "country": "Austria",
+    "lat": 47.4091141,
+    "lng": 10.747685
+   }
+  ]
+ },
+ {
+  "area": "AT · Brand",
+  "cc": "AT",
+  "lifts": 12,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Brand",
+    "country": "Austria",
+    "lat": 47.104245,
+    "lng": 9.7378763
+   }
+  ]
+ },
+ {
+  "area": "AT · Hinterstoder",
+  "cc": "AT",
+  "lifts": 11,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Hinterstoder",
+    "country": "Austria",
+    "lat": 47.6998016,
+    "lng": 14.1554223
+   }
+  ]
+ },
+ {
+  "area": "AT · Spital am Semmering",
+  "cc": "AT",
+  "lifts": 11,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Spital am Semmering",
+    "country": "Austria",
+    "lat": 47.6155452,
+    "lng": 15.7524034
+   }
+  ]
+ },
+ {
+  "area": "AT · Schwarzenberg",
+  "cc": "AT",
+  "lifts": 11,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Schwarzenberg",
+    "country": "Austria",
+    "lat": 47.4137551,
+    "lng": 9.852372
+   }
+  ]
+ },
+ {
+  "area": "IT · Bormio",
+  "cc": "IT",
+  "lifts": 11,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Bormio",
+    "country": "Italy",
+    "lat": 46.4676705,
+    "lng": 10.3774659
+   }
+  ]
+ },
+ {
+  "area": "IT · Aprica",
+  "cc": "IT",
+  "lifts": 11,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Aprica",
+    "country": "Italy",
+    "lat": 46.1540136,
+    "lng": 10.152581
+   }
+  ]
+ },
+ {
+  "area": "IT · Rocca di Cambio",
+  "cc": "IT",
+  "lifts": 11,
+  "uncovered": 10,
+  "towns": [
+   {
+    "name": "Rocca di Cambio",
+    "country": "Italy",
+    "lat": 42.2350354,
+    "lng": 13.489963
+   }
+  ]
+ },
+ {
+  "area": "AT · Nauders",
+  "cc": "AT",
+  "lifts": 11,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "Nauders",
+    "country": "Austria",
+    "lat": 46.8917562,
+    "lng": 10.5026037
+   }
+  ]
+ },
+ {
+  "area": "IT · Montecampione",
+  "cc": "IT",
+  "lifts": 11,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Montecampione",
+    "country": "Italy",
+    "lat": 45.8281473,
+    "lng": 10.1855511
+   }
+  ]
+ },
+ {
+  "area": "IT · Solda",
+  "cc": "IT",
+  "lifts": 10,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Solda",
+    "country": "Italy",
+    "lat": 46.5280433,
+    "lng": 10.5842617
+   }
+  ]
+ },
+ {
+  "area": "AT · Kühtai",
+  "cc": "AT",
+  "lifts": 10,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Kühtai",
+    "country": "Austria",
+    "lat": 47.2136222,
+    "lng": 11.0234047
+   }
+  ]
+ },
+ {
+  "area": "AT · Bodendorf",
+  "cc": "AT",
+  "lifts": 10,
+  "uncovered": 7,
+  "towns": [
+   {
+    "name": "Bodendorf",
+    "country": "Austria",
+    "lat": 47.1110103,
+    "lng": 14.0613785
+   }
+  ]
+ },
+ {
+  "area": "IT · Froia",
+  "cc": "IT",
+  "lifts": 10,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Froia",
+    "country": "Italy",
+    "lat": 46.8267086,
+    "lng": 10.5076123
+   }
+  ]
+ },
+ {
+  "area": "IT · Madesimo",
+  "cc": "IT",
+  "lifts": 10,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Madesimo",
+    "country": "Italy",
+    "lat": 46.4362982,
+    "lng": 9.3584136
+   }
+  ]
+ },
+ {
+  "area": "AT · Edlbach",
+  "cc": "AT",
+  "lifts": 10,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Edlbach",
+    "country": "Austria",
+    "lat": 47.710282,
+    "lng": 14.3416611
+   }
+  ]
+ },
+ {
+  "area": "IT · Camporosso",
+  "cc": "IT",
+  "lifts": 10,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Camporosso",
+    "country": "Italy",
+    "lat": 46.5092636,
+    "lng": 13.5328433
+   }
+  ]
+ },
+ {
+  "area": "AT · Waidring",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Waidring",
+    "country": "Austria",
+    "lat": 47.5842705,
+    "lng": 12.5687421
+   }
+  ]
+ },
+ {
+  "area": "AT · Kössen",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 5,
+  "towns": [
+   {
+    "name": "Kössen",
+    "country": "Austria",
+    "lat": 47.6703019,
+    "lng": 12.4055164
+   }
+  ]
+ },
+ {
+  "area": "IT · Falzeben",
+  "cc": "IT",
+  "lifts": 9,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Falzeben",
+    "country": "Italy",
+    "lat": 46.6657641,
+    "lng": 11.241173
+   }
+  ]
+ },
+ {
+  "area": "IT · Collesalardo",
+  "cc": "IT",
+  "lifts": 9,
+  "uncovered": 8,
+  "towns": [
+   {
+    "name": "Collesalardo",
+    "country": "Italy",
+    "lat": 41.9787744,
+    "lng": 14.132975
+   }
+  ]
+ },
+ {
+  "area": "AT · Ehrwald",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Ehrwald",
+    "country": "Austria",
+    "lat": 47.3986534,
+    "lng": 10.9205046
+   }
+  ]
+ },
+ {
+  "area": "AT · Medraz",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Medraz",
+    "country": "Austria",
+    "lat": 47.1425253,
+    "lng": 11.3425317
+   }
+  ]
+ },
+ {
+  "area": "IT · Granerolo",
+  "cc": "IT",
+  "lifts": 9,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Granerolo",
+    "country": "Italy",
+    "lat": 45.9014896,
+    "lng": 8.427503
+   }
+  ]
+ },
+ {
+  "area": "AT · Innerkrems",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Innerkrems",
+    "country": "Austria",
+    "lat": 46.9681058,
+    "lng": 13.7263797
+   }
+  ]
+ },
+ {
+  "area": "AT · Werfenweng",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Werfenweng",
+    "country": "Austria",
+    "lat": 47.4615532,
+    "lng": 13.2567806
+   }
+  ]
+ },
+ {
+  "area": "IT · Staffa",
+  "cc": "IT",
+  "lifts": 9,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Staffa",
+    "country": "Italy",
+    "lat": 45.9678886,
+    "lng": 7.9681478
+   }
+  ]
+ },
+ {
+  "area": "AT · Jerzens",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Jerzens",
+    "country": "Austria",
+    "lat": 47.1512086,
+    "lng": 10.7469146
+   }
+  ]
+ },
+ {
+  "area": "IT · Foppolo",
+  "cc": "IT",
+  "lifts": 9,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Foppolo",
+    "country": "Italy",
+    "lat": 46.0437409,
+    "lng": 9.7511844
+   }
+  ]
+ },
+ {
+  "area": "IT · Gionghi",
+  "cc": "IT",
+  "lifts": 9,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Gionghi",
+    "country": "Italy",
+    "lat": 45.9397228,
+    "lng": 11.2691526
+   }
+  ]
+ },
+ {
+  "area": "AT · Niederau",
+  "cc": "AT",
+  "lifts": 9,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Niederau",
+    "country": "Austria",
+    "lat": 47.4496738,
+    "lng": 12.0892967
+   }
+  ]
+ },
+ {
+  "area": "IT · Lanzada",
+  "cc": "IT",
+  "lifts": 9,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Lanzada",
+    "country": "Italy",
+    "lat": 46.2695995,
+    "lng": 9.8724176
+   }
+  ]
+ },
+ {
+  "area": "AT · Vandans",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Vandans",
+    "country": "Austria",
+    "lat": 47.0957061,
+    "lng": 9.8644414
+   }
+  ]
+ },
+ {
+  "area": "IT · Colle",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Colle",
+    "country": "Italy",
+    "lat": 46.8649702,
+    "lng": 11.3112482
+   }
+  ]
+ },
+ {
+  "area": "AT · Galtür",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Galtür",
+    "country": "Austria",
+    "lat": 46.9681674,
+    "lng": 10.1865341
+   }
+  ]
+ },
+ {
+  "area": "AT · Filzmoos",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Filzmoos",
+    "country": "Austria",
+    "lat": 47.4345005,
+    "lng": 13.5218458
+   }
+  ]
+ },
+ {
+  "area": "IT · Cadipietra",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Cadipietra",
+    "country": "Italy",
+    "lat": 46.9960093,
+    "lng": 11.9812416
+   }
+  ]
+ },
+ {
+  "area": "AT · Lachtal",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Lachtal",
+    "country": "Austria",
+    "lat": 47.2524874,
+    "lng": 14.3682392
+   }
+  ]
+ },
+ {
+  "area": "AT · Lofer",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Lofer",
+    "country": "Austria",
+    "lat": 47.5866984,
+    "lng": 12.6934197
+   }
+  ]
+ },
+ {
+  "area": "AT · Achenkirch",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Achenkirch",
+    "country": "Austria",
+    "lat": 47.5276244,
+    "lng": 11.7056026
+   }
+  ]
+ },
+ {
+  "area": "AT · Biberwier",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Biberwier",
+    "country": "Austria",
+    "lat": 47.3823667,
+    "lng": 10.8915055
+   }
+  ]
+ },
+ {
+  "area": "AT · Vorberg",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Vorberg",
+    "country": "Austria",
+    "lat": 47.4127904,
+    "lng": 13.6356589
+   }
+  ]
+ },
+ {
+  "area": "IT · Malcesine",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 6,
+  "towns": [
+   {
+    "name": "Malcesine",
+    "country": "Italy",
+    "lat": 45.7643442,
+    "lng": 10.8100598
+   }
+  ]
+ },
+ {
+  "area": "AT · Gargellen",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Gargellen",
+    "country": "Austria",
+    "lat": 46.9721035,
+    "lng": 9.9187223
+   }
+  ]
+ },
+ {
+  "area": "AT · Rauris",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Rauris",
+    "country": "Austria",
+    "lat": 47.2286279,
+    "lng": 12.9941152
+   }
+  ]
+ },
+ {
+  "area": "AT · Altaussee",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Altaussee",
+    "country": "Austria",
+    "lat": 47.6398954,
+    "lng": 13.7640614
+   }
+  ]
+ },
+ {
+  "area": "AT · Wald am Arlberg",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Wald am Arlberg",
+    "country": "Austria",
+    "lat": 47.1293588,
+    "lng": 10.0401301
+   }
+  ]
+ },
+ {
+  "area": "IT · Barzio",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Barzio",
+    "country": "Italy",
+    "lat": 45.9460948,
+    "lng": 9.4687648
+   }
+  ]
+ },
+ {
+  "area": "IT · Ravascletto",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Ravascletto",
+    "country": "Italy",
+    "lat": 46.5229362,
+    "lng": 12.9221152
+   }
+  ]
+ },
+ {
+  "area": "IT · Sappada",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Sappada",
+    "country": "Italy",
+    "lat": 46.5655394,
+    "lng": 12.6802584
+   }
+  ]
+ },
+ {
+  "area": "IT · Ovindoli",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Ovindoli",
+    "country": "Italy",
+    "lat": 42.137031,
+    "lng": 13.516097
+   }
+  ]
+ },
+ {
+  "area": "IT · Montescheno",
+  "cc": "IT",
+  "lifts": 8,
+  "uncovered": 6,
+  "towns": [
+   {
+    "name": "Montescheno",
+    "country": "Italy",
+    "lat": 46.06792,
+    "lng": 8.2252449
+   }
+  ]
+ },
+ {
+  "area": "AT · Sankt Urban",
+  "cc": "AT",
+  "lifts": 8,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Sankt Urban",
+    "country": "Austria",
+    "lat": 46.7502901,
+    "lng": 14.168588
+   }
+  ]
+ },
+ {
+  "area": "AT · Obergaimberg",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Obergaimberg",
+    "country": "Austria",
+    "lat": 46.8462151,
+    "lng": 12.7810068
+   }
+  ]
+ },
+ {
+  "area": "AT · Lackenhof",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Lackenhof",
+    "country": "Austria",
+    "lat": 47.8697008,
+    "lng": 15.1515861
+   }
+  ]
+ },
+ {
+  "area": "AT · Lassing",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 5,
+  "towns": [
+   {
+    "name": "Lassing",
+    "country": "Austria",
+    "lat": 47.744228,
+    "lng": 14.8940728
+   }
+  ]
+ },
+ {
+  "area": "AT · Sankt Lambrecht",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Sankt Lambrecht",
+    "country": "Austria",
+    "lat": 47.072029,
+    "lng": 14.2990842
+   }
+  ]
+ },
+ {
+  "area": "AT · Aflenz Kurort",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Aflenz Kurort",
+    "country": "Austria",
+    "lat": 47.5438784,
+    "lng": 15.2386756
+   }
+  ]
+ },
+ {
+  "area": "AT · Roith",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 5,
+  "towns": [
+   {
+    "name": "Roith",
+    "country": "Austria",
+    "lat": 47.7913061,
+    "lng": 13.7566636
+   }
+  ]
+ },
+ {
+  "area": "AT · Sillianberg",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Sillianberg",
+    "country": "Austria",
+    "lat": 46.7549315,
+    "lng": 12.4061432
+   }
+  ]
+ },
+ {
+  "area": "AT · Zams",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Zams",
+    "country": "Austria",
+    "lat": 47.1582937,
+    "lng": 10.5890562
+   }
+  ]
+ },
+ {
+  "area": "IT · Lurisia",
+  "cc": "IT",
+  "lifts": 7,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Lurisia",
+    "country": "Italy",
+    "lat": 44.3032639,
+    "lng": 7.7082097
+   }
+  ]
+ },
+ {
+  "area": "AT · Schoppernau",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Schoppernau",
+    "country": "Austria",
+    "lat": 47.3133602,
+    "lng": 10.0150897
+   }
+  ]
+ },
+ {
+  "area": "AT · Schwarzenberg am Böhmerwald",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 5,
+  "towns": [
+   {
+    "name": "Schwarzenberg am Böhmerwald",
+    "country": "Austria",
+    "lat": 48.7306113,
+    "lng": 13.8342191
+   }
+  ]
+ },
+ {
+  "area": "IT · Pracupola",
+  "cc": "IT",
+  "lifts": 7,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Pracupola",
+    "country": "Italy",
+    "lat": 46.531114,
+    "lng": 10.9592684
+   }
+  ]
+ },
+ {
+  "area": "AT · Palfen",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Palfen",
+    "country": "Austria",
+    "lat": 47.3712195,
+    "lng": 13.427595
+   }
+  ]
+ },
+ {
+  "area": "IT · Oga",
+  "cc": "IT",
+  "lifts": 7,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Oga",
+    "country": "Italy",
+    "lat": 46.4630826,
+    "lng": 10.3470361
+   }
+  ]
+ },
+ {
+  "area": "IT · Camandona",
+  "cc": "IT",
+  "lifts": 7,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Camandona",
+    "country": "Italy",
+    "lat": 45.644165,
+    "lng": 8.09972
+   }
+  ]
+ },
+ {
+  "area": "AT · Pankrazberg",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Pankrazberg",
+    "country": "Austria",
+    "lat": 47.3289382,
+    "lng": 11.8408468
+   }
+  ]
+ },
+ {
+  "area": "IT · San Giacomo di Roburent",
+  "cc": "IT",
+  "lifts": 7,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "San Giacomo di Roburent",
+    "country": "Italy",
+    "lat": 44.2927392,
+    "lng": 7.8771114
+   }
+  ]
+ },
+ {
+  "area": "AT · Seltschach",
+  "cc": "AT",
+  "lifts": 7,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Seltschach",
+    "country": "Austria",
+    "lat": 46.5398649,
+    "lng": 13.7037919
+   }
+  ]
+ },
+ {
+  "area": "AT · Obertraun",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Obertraun",
+    "country": "Austria",
+    "lat": 47.5580272,
+    "lng": 13.685288
+   }
+  ]
+ },
+ {
+  "area": "AT · Tannheim",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Tannheim",
+    "country": "Austria",
+    "lat": 47.4994166,
+    "lng": 10.5160985
+   }
+  ]
+ },
+ {
+  "area": "IT · Peio Fonti",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Peio Fonti",
+    "country": "Italy",
+    "lat": 46.3546886,
+    "lng": 10.6628811
+   }
+  ]
+ },
+ {
+  "area": "AT · St. Jakob",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "St. Jakob",
+    "country": "Austria",
+    "lat": 46.9158079,
+    "lng": 12.3333515
+   }
+  ]
+ },
+ {
+  "area": "AT · Mariazell",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Mariazell",
+    "country": "Austria",
+    "lat": 47.7717395,
+    "lng": 15.3174781
+   }
+  ]
+ },
+ {
+  "area": "AT · Plangeross",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Plangeross",
+    "country": "Austria",
+    "lat": 46.9870149,
+    "lng": 10.867896
+   }
+  ]
+ },
+ {
+  "area": "AT · Innerlaterns",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Innerlaterns",
+    "country": "Austria",
+    "lat": 47.2574996,
+    "lng": 9.7420875
+   }
+  ]
+ },
+ {
+  "area": "AT · Buchberg",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Buchberg",
+    "country": "Austria",
+    "lat": 47.632169,
+    "lng": 12.2495992
+   }
+  ]
+ },
+ {
+  "area": "AT · See",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "See",
+    "country": "Austria",
+    "lat": 47.0833333,
+    "lng": 10.4666667
+   }
+  ]
+ },
+ {
+  "area": "AT · St. Jakob in Haus",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "St. Jakob in Haus",
+    "country": "Austria",
+    "lat": 47.498375,
+    "lng": 12.5502397
+   }
+  ]
+ },
+ {
+  "area": "IT · Piazzatorre",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Piazzatorre",
+    "country": "Italy",
+    "lat": 45.9897167,
+    "lng": 9.6837979
+   }
+  ]
+ },
+ {
+  "area": "AT · Fendels",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Fendels",
+    "country": "Austria",
+    "lat": 47.053763,
+    "lng": 10.676418
+   }
+  ]
+ },
+ {
+  "area": "IT · Campitello Matese",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Campitello Matese",
+    "country": "Italy",
+    "lat": 41.4618523,
+    "lng": 14.3934605
+   }
+  ]
+ },
+ {
+  "area": "IT · Santa Caterina Valfurva",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Santa Caterina Valfurva",
+    "country": "Italy",
+    "lat": 46.4121459,
+    "lng": 10.4951981
+   }
+  ]
+ },
+ {
+  "area": "IT · Angolo Terme",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 3,
+  "towns": [
+   {
+    "name": "Angolo Terme",
+    "country": "Italy",
+    "lat": 45.8910363,
+    "lng": 10.1460986
+   }
+  ]
+ },
+ {
+  "area": "AT · Kappl",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Kappl",
+    "country": "Austria",
+    "lat": 47.0633793,
+    "lng": 10.3755315
+   }
+  ]
+ },
+ {
+  "area": "IT · Piancavallo",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Piancavallo",
+    "country": "Italy",
+    "lat": 46.1092703,
+    "lng": 12.5190567
+   }
+  ]
+ },
+ {
+  "area": "AT · Kirchschlag bei Linz",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Kirchschlag bei Linz",
+    "country": "Austria",
+    "lat": 48.4130943,
+    "lng": 14.2764418
+   }
+  ]
+ },
+ {
+  "area": "AT · Mönchegg",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Mönchegg",
+    "country": "Austria",
+    "lat": 47.089022,
+    "lng": 14.6350526
+   }
+  ]
+ },
+ {
+  "area": "AT · Hochrindl",
+  "cc": "AT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Hochrindl",
+    "country": "Austria",
+    "lat": 46.8640173,
+    "lng": 13.9981567
+   }
+  ]
+ },
+ {
+  "area": "IT · Filettino",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 5,
+  "towns": [
+   {
+    "name": "Filettino",
+    "country": "Italy",
+    "lat": 41.891424,
+    "lng": 13.327496
+   }
+  ]
+ },
+ {
+  "area": "IT · Bolognola",
+  "cc": "IT",
+  "lifts": 6,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Bolognola",
+    "country": "Italy",
+    "lat": 42.9933518,
+    "lng": 13.227848
+   }
+  ]
+ },
+ {
+  "area": "AT · Steinach am Brenner",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Steinach am Brenner",
+    "country": "Austria",
+    "lat": 47.0907467,
+    "lng": 11.4665722
+   }
+  ]
+ },
+ {
+  "area": "IT · Lana",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Lana",
+    "country": "Italy",
+    "lat": 46.6160189,
+    "lng": 11.1448586
+   }
+  ]
+ },
+ {
+  "area": "AT · Ranggen",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Ranggen",
+    "country": "Austria",
+    "lat": 47.2576977,
+    "lng": 11.211065
+   }
+  ]
+ },
+ {
+  "area": "IT · Lutago",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Lutago",
+    "country": "Italy",
+    "lat": 46.9510586,
+    "lng": 11.9212229
+   }
+  ]
+ },
+ {
+  "area": "AT · Schmelz",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Schmelz",
+    "country": "Austria",
+    "lat": 47.8643771,
+    "lng": 15.3596497
+   }
+  ]
+ },
+ {
+  "area": "AT · Stappitz",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Stappitz",
+    "country": "Austria",
+    "lat": 46.9903599,
+    "lng": 13.1721351
+   }
+  ]
+ },
+ {
+  "area": "AT · Techendorf",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Techendorf",
+    "country": "Austria",
+    "lat": 46.7179468,
+    "lng": 13.2902353
+   }
+  ]
+ },
+ {
+  "area": "AT · Biberwier",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Biberwier",
+    "country": "Austria",
+    "lat": 47.3823667,
+    "lng": 10.8915055
+   }
+  ]
+ },
+ {
+  "area": "AT · Forstau",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Forstau",
+    "country": "Austria",
+    "lat": 47.378405,
+    "lng": 13.5492954
+   }
+  ]
+ },
+ {
+  "area": "AT · Rodarm",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Rodarm",
+    "country": "Austria",
+    "lat": 46.7098738,
+    "lng": 12.6063923
+   }
+  ]
+ },
+ {
+  "area": "AT · Wenten",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Wenten",
+    "country": "Austria",
+    "lat": 47.7810049,
+    "lng": 14.7612083
+   }
+  ]
+ },
+ {
+  "area": "IT · Pescasseroli",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Pescasseroli",
+    "country": "Italy",
+    "lat": 41.808401,
+    "lng": 13.789282
+   }
+  ]
+ },
+ {
+  "area": "AT · St. Corona am Wechsel",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "St. Corona am Wechsel",
+    "country": "Austria",
+    "lat": 47.5870539,
+    "lng": 16.008036
+   }
+  ]
+ },
+ {
+  "area": "AT · Unterort",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Unterort",
+    "country": "Austria",
+    "lat": 46.5414595,
+    "lng": 14.7826337
+   }
+  ]
+ },
+ {
+  "area": "AT · Tulfes",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Tulfes",
+    "country": "Austria",
+    "lat": 47.2584056,
+    "lng": 11.534256
+   }
+  ]
+ },
+ {
+  "area": "IT · Champorcher",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Champorcher",
+    "country": "Italy",
+    "lat": 45.6238736,
+    "lng": 7.6210174
+   }
+  ]
+ },
+ {
+  "area": "IT · Prada",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Prada",
+    "country": "Italy",
+    "lat": 45.8011808,
+    "lng": 10.9582868
+   }
+  ]
+ },
+ {
+  "area": "IT · Castelsantangelo sul Nera",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Castelsantangelo sul Nera",
+    "country": "Italy",
+    "lat": 42.8944925,
+    "lng": 13.1539297
+   }
+  ]
+ },
+ {
+  "area": "IT · Prati di Tivo",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Prati di Tivo",
+    "country": "Italy",
+    "lat": 42.4997632,
+    "lng": 13.5595881
+   }
+  ]
+ },
+ {
+  "area": "AT · Au",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Au",
+    "country": "Austria",
+    "lat": 47.5551628,
+    "lng": 13.3414319
+   }
+  ]
+ },
+ {
+  "area": "AT · Riefensberg",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Riefensberg",
+    "country": "Austria",
+    "lat": 47.5045142,
+    "lng": 9.9638858
+   }
+  ]
+ },
+ {
+  "area": "AT · Hohentauern",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Hohentauern",
+    "country": "Austria",
+    "lat": 47.4339999,
+    "lng": 14.4834523
+   }
+  ]
+ },
+ {
+  "area": "IT · Toceno",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Toceno",
+    "country": "Italy",
+    "lat": 46.1435648,
+    "lng": 8.4666927
+   }
+  ]
+ },
+ {
+  "area": "IT · Gallio",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 4,
+  "towns": [
+   {
+    "name": "Gallio",
+    "country": "Italy",
+    "lat": 45.8926258,
+    "lng": 11.5471016
+   }
+  ]
+ },
+ {
+  "area": "IT · Forni di Sopra",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 1,
+  "towns": [
+   {
+    "name": "Forni di Sopra",
+    "country": "Italy",
+    "lat": 46.4202272,
+    "lng": 12.5855959
+   }
+  ]
+ },
+ {
+  "area": "IT · Roncalto",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Roncalto",
+    "country": "Italy",
+    "lat": 45.854381,
+    "lng": 11.4878823
+   }
+  ]
+ },
+ {
+  "area": "AT · Pertisau",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Pertisau",
+    "country": "Austria",
+    "lat": 47.4400701,
+    "lng": 11.6990088
+   }
+  ]
+ },
+ {
+  "area": "AT · Unterhaus",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 2,
+  "towns": [
+   {
+    "name": "Unterhaus",
+    "country": "Austria",
+    "lat": 46.7974778,
+    "lng": 13.4597006
+   }
+  ]
+ },
+ {
+  "area": "IT · Usseglio",
+  "cc": "IT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Usseglio",
+    "country": "Italy",
+    "lat": 45.2331973,
+    "lng": 7.2177346
+   }
+  ]
+ },
+ {
+  "area": "AT · Turnau",
+  "cc": "AT",
+  "lifts": 5,
+  "uncovered": 0,
+  "towns": [
+   {
+    "name": "Turnau",
+    "country": "Austria",
+    "lat": 47.5585706,
+    "lng": 15.3376224
+   }
+  ]
+ }
+]

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narty – Włochy, Austria, Francja – ranking noclegów z Booking.com</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root { --bg:#f4f6f9; --card:#fff; --ink:#1d2433; --muted:#667085; --line:#e3e7ee;
+          --accent:#0b5cad; --good:#1a7f4b; --mid:#b7791f; --bad:#b42318; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:linear-gradient(135deg,#0b3d75,#0b5cad); color:#fff; padding:22px 28px; }
+  header h1 { margin:0 0 4px; font-size:22px; }
+  header p { margin:0; opacity:.85; }
+  main { padding:18px 28px 40px; max-width:1500px; margin:auto; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px 18px; align-items:end; }
+  label { display:block; font-size:12px; color:var(--muted); margin-bottom:3px; font-weight:600; }
+  input[type=number], input[type=text], select { width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; background:#fff; }
+  input[type=range] { width:100%; }
+  .chk { display:flex; gap:6px; align-items:center; font-size:13px; color:var(--ink); font-weight:400; margin:0; }
+  .weights output { font-weight:700; color:var(--accent); }
+  .stats { display:flex; gap:22px; flex-wrap:wrap; color:var(--muted); font-size:13px; }
+  .stats b { color:var(--ink); }
+  table { width:100%; border-collapse:collapse; background:var(--card); }
+  th, td { padding:8px 9px; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }
+  th { position:sticky; top:0; background:#eef2f7; font-size:12px; color:#344054; cursor:pointer; user-select:none; white-space:nowrap; z-index:2; }
+  th.sorted::after { content:" ▼"; } th.sorted.asc::after { content:" ▲"; }
+  tr:hover td { background:#f8fafc; }
+  td.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .rank { font-weight:800; font-size:16px; color:var(--accent); text-align:center; }
+  .thumb { width:92px; height:68px; object-fit:cover; border-radius:6px; display:block; background:#ddd; }
+  .name a { color:var(--ink); font-weight:700; text-decoration:none; } .name a:hover { color:var(--accent); text-decoration:underline; }
+  .sub { color:var(--muted); font-size:12px; }
+  .pill { display:inline-block; padding:1px 7px; border-radius:10px; font-size:11px; background:#eef2f7; color:#344054; margin:2px 3px 0 0; }
+  .pill.green { background:#e3f5ec; color:var(--good); } .pill.orange { background:#fdf1dc; color:var(--mid); }
+  .score { display:inline-block; min-width:38px; padding:3px 6px; border-radius:6px 6px 6px 0; background:#003b95; color:#fff; font-weight:700; text-align:center; }
+  .total { font-weight:800; font-size:16px; }
+  .bars { display:flex; gap:2px; margin-top:3px; height:6px; width:110px; }
+  .bars span { display:block; height:100%; border-radius:2px; }
+  .b-price { background:#2e90fa; } .b-rate { background:#12b76a; } .b-dist { background:#f79009; }
+  .legend span { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 12px; vertical-align:middle; }
+  #map { height:640px; border-radius:10px; border:1px solid var(--line); }
+  details summary { cursor:pointer; font-weight:600; }
+  .tablewrap { border:1px solid var(--line); border-radius:10px; overflow:auto; max-height:78vh; }
+  .tabs button { border:1px solid var(--line); background:#fff; padding:6px 14px; border-radius:6px; cursor:pointer; font:inherit; margin-right:6px; }
+  .tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .muted { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>⛷️ Narty – Włochy, Austria, Francja – ranking noclegów (Booking.com)</h1>
+  <p id="subtitle"></p>
+</header>
+<main>
+  <div class="panel weights">
+    <div class="grid">
+      <div><label>Waga: cena <output id="wPriceV"></output></label><input type="range" id="wPrice" min="0" max="100" value="40"></div>
+      <div><label>Waga: ocena gości (1–10) <output id="wRateV"></output></label><input type="range" id="wRate" min="0" max="100" value="35"></div>
+      <div><label>Waga: odległość od wyciągu <output id="wDistV"></output></label><input type="range" id="wDist" min="0" max="100" value="25"></div>
+      <div><label>Kraj</label><select id="fCountry"><option value="">Wszystkie kraje</option>
+        <option value="Włochy">Włochy</option><option value="dolomiti">Włochy – tylko Dolomiti Superski</option>
+        <option value="Austria">Austria</option><option value="Francja">Francja</option></select></div>
+    </div>
+    <div class="grid" style="margin-top:12px">
+      <div style="grid-column:1/-1"><label>Ośrodek / rejon narciarski</label><select id="fArea"><option value="">Wszystkie ośrodki</option></select></div>
+    </div>
+    <div class="grid" style="margin-top:12px">
+      <div><label>Maks. cena za pobyt (<span class="cur"></span>)</label><input type="number" id="fPrice" placeholder="bez limitu"></div>
+      <div><label>Min. ocena gości</label><input type="number" id="fRating" min="1" max="10" step="0.1" placeholder="np. 8"></div>
+      <div><label>Maks. odległość od wyciągu (m)</label><input type="number" id="fDist" placeholder="bez limitu"></div>
+      <div><label>Szukaj w nazwie / miejscowości</label><input type="text" id="fText" placeholder="np. Selva, chalet…"></div>
+    </div>
+    <div class="grid" style="margin-top:12px">
+      <label class="chk"><input type="checkbox" id="fWhole"> tylko całe lokale (apartamenty, domy, chalety)</label>
+      <label class="chk"><input type="checkbox" id="fSingle"> tylko 1 lokal/pokój dla całej grupy</label>
+      <label class="chk"><input type="checkbox" id="fRated"> ukryj obiekty bez ocen</label>
+      <label class="chk"><input type="checkbox" id="fKnownDist"> tylko odległości podane przez Booking (bez szacunków)</label>
+    </div>
+  </div>
+
+  <div class="panel stats" id="stats"></div>
+
+  <div class="tabs" style="margin-bottom:10px">
+    <button id="tabTable" class="on">Ranking</button><button id="tabMap">Mapa</button>
+    <span class="legend sub"> Składowe wyniku:<span class="b-price"></span>cena<span class="b-rate"></span>ocena<span class="b-dist"></span>wyciąg</span>
+  </div>
+  <div id="viewTable" class="tablewrap">
+    <table>
+      <thead><tr>
+        <th data-k="rank">#</th><th></th><th data-k="name">Obiekt</th><th data-k="area">Rejon</th>
+        <th data-k="price" class="num">Cena za pobyt</th><th data-k="ppn" class="num">Os./noc</th>
+        <th data-k="pricePln" class="num pln">Pobyt PLN</th><th data-k="ppPln" class="num pln">Za osobę PLN</th>
+        <th data-k="rating" class="num">Ocena</th><th data-k="ski_m" class="num">Do wyciągu</th>
+        <th data-k="total" class="num sorted">Wynik</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div id="viewMap" style="display:none"><div id="map"></div></div>
+
+  <div class="panel" style="margin-top:14px">
+    <details>
+      <summary>Jak liczony jest ranking?</summary>
+      <ul>
+        <li><b>Cena</b> – cena za cały pobyt (z podatkami i opłatami pokazanymi przez Booking) przeliczona na osobę i noc.
+            Skala logarytmiczna: najtańsze 5% ofert = 100 pkt, najdroższe 5% = 0 pkt.</li>
+        <li><b>Ocena</b> – ocena gości z Booking (1–10), korygowana liczbą opinii (mało opinii → ocena „przyciągana” do średniej).
+            6,0 i mniej = 0 pkt, 10 = 100 pkt. Obiekty bez ocen dostają ocenę 7,0.</li>
+        <li><b>Odległość od wyciągu</b> – wartość podawana przez Booking („X m from ski lift”, ski-to-door = 0 m).
+            Booking podaje ją tylko dla części ofert – dla pozostałych (oznaczone „~” i „szacunek”) liczona jest odległość
+            w linii prostej od współrzędnych obiektu z Bookinga do najbliższej stacji wyciągu z OpenStreetMap
+            (dla ofert, gdzie są obie wartości, mediana różnicy to ok. 20 m).
+            Punkty: 0 m = 100, 300 m ≈ 78, 500 m ≈ 62, 1 km ≈ 37, 2 km ≈ 17. Brak danych = 20 pkt.</li>
+        <li><b>Ceny w PLN</b> – cena z Bookinga w euro przeliczona po średnim kursie NBP (tabela A) z dnia budowania strony;
+            „Za osobę PLN” = cena całego pobytu w złotych podzielona przez liczbę osób.</li>
+        <li><b>Wynik</b> = średnia ważona trzech składowych (wagi ustawiasz suwakami), 0–100.</li>
+      </ul>
+      <p class="muted">Ceny i dostępność pochodzą z momentu pobrania danych i mogą się zmienić. Booking dla 7 osób może proponować kombinację kilku lokali/pokoi – widać to w opisie konfiguracji.</p>
+    </details>
+  </div>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+const META = DATA.meta, PROPS = DATA.props;
+const $ = id => document.getElementById(id);
+const fmt0 = new Intl.NumberFormat('pl-PL', {maximumFractionDigits:0});
+const fmt1 = new Intl.NumberFormat('pl-PL', {minimumFractionDigits:1, maximumFractionDigits:1});
+const CUR = META.currency === 'EUR' ? '€' : META.currency;
+document.querySelectorAll('.cur').forEach(e => e.textContent = CUR);
+const nightsPeople = META.nights * META.adults;
+const RATE = META.currency === 'PLN' ? 1 : (META.pln_rate || null);
+if (!RATE) document.querySelectorAll('th.pln').forEach(e => e.style.display = 'none');
+
+$('subtitle').textContent = `Przyjazd ${META.checkin} · wyjazd ${META.checkout} (${META.nights} nocy) · ${META.adults} osób · ` +
+  `${PROPS.length} ofert · dane pobrane ${META.generated}` +
+  (RATE && META.pln_rate ? ` · kurs NBP ${META.pln_date}: 1 € = ${META.pln_rate} zł` : '');
+
+// ---------- składowe wyniku (liczone raz, na całym zbiorze)
+const clip = (x,a=0,b=1) => Math.max(a, Math.min(b, x));
+PROPS.forEach(p => {
+  p.ppn = p.price / nightsPeople;
+  p.pricePln = RATE ? p.price * RATE : null;
+  p.ppPln = RATE ? p.pricePln / META.adults : null;
+});
+const ppnSorted = PROPS.map(p => p.ppn).sort((a,b) => a-b);
+const pct = q => ppnSorted[Math.min(ppnSorted.length-1, Math.floor(q*(ppnSorted.length-1)))];
+const lo = Math.log(pct(0.05)), hi = Math.log(pct(0.95));
+const rated = PROPS.filter(p => p.rating);
+const C = rated.length ? rated.reduce((s,p) => s+p.rating, 0)/rated.length : 8;
+const M = 8;  // "wirtualne" opinie średniej
+PROPS.forEach(p => {
+  p.sPrice = hi > lo ? clip((hi - Math.log(p.ppn)) / (hi - lo)) : 1;
+  const adj = p.rating ? (p.reviews*p.rating + M*C) / (p.reviews + M) : 7.0;
+  p.ratingAdj = adj;
+  p.sRate = clip((adj - 6) / 4);
+  p.sDist = p.ski_m == null ? 0.2 : 1 / (1 + Math.pow(p.ski_m/700, 1.5));
+});
+
+// ---------- rejony
+// rejony pogrupowane według kraju, w grupie od największej liczby ofert
+const areaCount = {};
+PROPS.forEach(p => areaCount[p.area] = (areaCount[p.area] || 0) + 1);
+const GROUPS = [['Dolomiti Superski (Włochy)', a => a.startsWith('IT · Dolomiti')],
+                ['Włochy – pozostałe', a => a.startsWith('IT · ') && !a.startsWith('IT · Dolomiti')],
+                ['Austria', a => a.startsWith('AT · ')],
+                ['Francja', a => a.startsWith('FR · ')]];
+GROUPS.forEach(([label, test]) => {
+  const areas = Object.keys(areaCount).filter(test).sort((a,b) => areaCount[b] - areaCount[a] || a.localeCompare(b, 'pl'));
+  if (!areas.length) return;
+  const og = document.createElement('optgroup'); og.label = `${label} – ${areas.length} ośrodków`;
+  areas.forEach(a => {
+    const o = document.createElement('option'); o.value = a;
+    o.textContent = `${a.replace(/^(IT|AT|FR) · (Dolomiti – )?/, '')} (${areaCount[a]})`; og.appendChild(o);
+  });
+  $('fArea').appendChild(og);
+});
+const isDolo = p => p.area.startsWith('IT · Dolomiti');
+
+let sortKey = 'total', sortAsc = false, current = [];
+
+function compute() {
+  const wP = +$('wPrice').value, wR = +$('wRate').value, wD = +$('wDist').value, W = (wP+wR+wD) || 1;
+  $('wPriceV').textContent = Math.round(100*wP/W)+'%';
+  $('wRateV').textContent = Math.round(100*wR/W)+'%';
+  $('wDistV').textContent = Math.round(100*wD/W)+'%';
+  PROPS.forEach(p => {
+    p.cP = 100*wP*p.sPrice/W; p.cR = 100*wR*p.sRate/W; p.cD = 100*wD*p.sDist/W;
+    p.total = p.cP + p.cR + p.cD;
+  });
+  // ranking globalny (niezależny od filtrów)
+  [...PROPS].sort((a,b) => b.total - a.total).forEach((p,i) => p.rank = i+1);
+
+  const country = $('fCountry').value;
+  const area = $('fArea').value, maxP = parseFloat($('fPrice').value), minR = parseFloat($('fRating').value),
+        maxD = parseFloat($('fDist').value), txt = $('fText').value.trim().toLowerCase();
+  current = PROPS.filter(p =>
+    (!area || p.area === area) &&
+    (!country || (country === 'dolomiti' ? isDolo(p) : p.country === country)) &&
+    (isNaN(maxP) || p.price <= maxP) &&
+    (isNaN(minR) || (p.rating && p.rating >= minR)) &&
+    (isNaN(maxD) || (p.ski_m != null && p.ski_m <= maxD)) &&
+    (!$('fWhole').checked || p.whole) &&
+    (!$('fSingle').checked || p.units <= 1) &&
+    (!$('fRated').checked || p.rating) &&
+    (!$('fKnownDist').checked || p.ski_src === 'booking') &&
+    (!txt || (p.name+' '+p.city+' '+p.town+' '+p.area).toLowerCase().includes(txt)));
+
+  const val = p => sortKey === 'rating' ? (p.rating || 0) : sortKey === 'ski_m' ? (p.ski_m ?? 1e9) : p[sortKey];
+  current.sort((a,b) => {
+    const x = val(a), y = val(b);
+    const r = typeof x === 'string' ? x.localeCompare(y, 'pl') : x - y;
+    return sortAsc ? r : -r;
+  });
+  render();
+}
+
+function esc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function render() {
+  const rows = current.slice(0, 600).map(p => {
+    const cfg = [p.unit_desc, p.unit_name].filter(Boolean).join(' · ');
+    const extra = [];
+    if (p.bedrooms) extra.push(`${p.bedrooms} sypialni`);
+    if (p.bathrooms) extra.push(`${p.bathrooms} łaz.`);
+    if (p.beds) extra.push(`${p.beds} łóżek`);
+    const pills = [`<span class="pill">${esc(p.type)}</span>`];
+    if (p.units > 1) pills.push(`<span class="pill orange">${p.units} lokale/pokoje</span>`);
+    if (p.ski_to_door) pills.push(`<span class="pill green">ski-to-door</span>`);
+    if (p.free_cancel) pills.push(`<span class="pill green">bezpłatne odwołanie</span>`);
+    if (p.discounts.length) pills.push(`<span class="pill">${esc(p.discounts.join(', '))}</span>`);
+    const rating = p.rating
+      ? `<span class="score">${fmt1.format(p.rating)}</span><div class="sub">${fmt0.format(p.reviews)} opinii</div>`
+      : `<span class="sub">brak ocen</span>`;
+    const distTxt = p.ski_m == null ? '' : (p.ski_m >= 1000 ? fmt1.format(p.ski_m/1000)+' km' : fmt0.format(p.ski_m)+' m');
+    const dist = p.ski_m == null ? '<span class="sub">brak danych</span>'
+      : p.ski_src === 'osm' ? `<span title="Booking nie podaje – szacunek: linia prosta do najbliższej stacji wyciągu (OpenStreetMap)">~${distTxt}</span><div class="sub">szacunek</div>`
+      : `${distTxt}<div class="sub">${p.ski_to_door ? 'ski-to-door' : 'Booking'}</div>`;
+    const before = p.price_before_discount && p.price_before_discount > p.price + 1
+      ? `<div class="sub"><s>${CUR} ${fmt0.format(p.price_before_discount)}</s></div>` : '';
+    return `<tr>
+      <td class="rank">${p.rank}</td>
+      <td>${p.photo ? `<a href="${esc(p.url)}" target="_blank"><img class="thumb" loading="lazy" src="${esc(p.photo)}"></a>` : ''}</td>
+      <td class="name"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>${p.stars ? ' <span class="sub">'+'★'.repeat(p.stars)+'</span>' : ''}
+        <div class="sub">${esc(p.city)}${p.address ? ', '+esc(p.address) : ''}</div>
+        <div class="sub">${esc(cfg)}${extra.length ? ' · '+extra.join(', ') : ''}</div>
+        <div>${pills.join('')}</div></td>
+      <td><div>${esc(p.area.replace(/^(IT|AT|FR) · /, ''))}</div><div class="sub">${esc(p.country || '')}</div><div class="sub">szukano: ${esc(p.town)}</div></td>
+      <td class="num"><b>${CUR} ${fmt0.format(p.price)}</b>${before}</td>
+      <td class="num">${CUR} ${fmt0.format(p.ppn)}</td>
+      ${RATE ? `<td class="num"><b>${fmt0.format(p.pricePln)} zł</b></td>
+      <td class="num">${fmt0.format(p.ppPln)} zł<div class="sub">${fmt0.format(p.ppPln / META.nights)} zł/noc</div></td>` : ''}
+      <td class="num">${rating}</td>
+      <td class="num">${dist}</td>
+      <td class="num"><span class="total">${fmt0.format(p.total)}</span>
+        <div class="bars" title="cena ${fmt0.format(p.cP)} + ocena ${fmt0.format(p.cR)} + wyciąg ${fmt0.format(p.cD)}">
+          <span class="b-price" style="width:${p.cP}%"></span><span class="b-rate" style="width:${p.cR}%"></span><span class="b-dist" style="width:${p.cD}%"></span></div></td>
+    </tr>`;
+  });
+  $('rows').innerHTML = rows.join('') || '<tr><td colspan="11" class="muted" style="padding:20px">Brak ofert spełniających filtry.</td></tr>';
+
+  const prices = current.map(p => p.price);
+  const withR = current.filter(p => p.rating);
+  $('stats').innerHTML = `<span>Pokazano: <b>${current.length}</b> z ${PROPS.length} ofert${current.length > 600 ? ' (tabela: pierwsze 600)' : ''}</span>` +
+    (prices.length ? `<span>Najtaniej: <b>${CUR} ${fmt0.format(Math.min(...prices))}</b></span>
+     <span>Mediana ceny: <b>${CUR} ${fmt0.format(prices.sort((a,b)=>a-b)[Math.floor(prices.length/2)])}</b></span>` : '') +
+    (withR.length ? `<span>Średnia ocena: <b>${fmt1.format(withR.reduce((s,p)=>s+p.rating,0)/withR.length)}</b></span>` : '') +
+    `<span>≤ 300 m od wyciągu: <b>${current.filter(p => p.ski_m != null && p.ski_m <= 300).length}</b></span>`;
+
+  document.querySelectorAll('th[data-k]').forEach(th => {
+    th.classList.toggle('sorted', th.dataset.k === sortKey);
+    th.classList.toggle('asc', th.dataset.k === sortKey && sortAsc);
+  });
+  if (mapOn) drawMap();
+}
+
+document.querySelectorAll('th[data-k]').forEach(th => th.addEventListener('click', () => {
+  const k = th.dataset.k;
+  if (sortKey === k) sortAsc = !sortAsc;
+  else { sortKey = k; sortAsc = ['rank','price','ppn','pricePln','ppPln','ski_m','name','area'].includes(k); }
+  compute();
+}));
+['wPrice','wRate','wDist','fCountry','fArea','fPrice','fRating','fDist','fText','fWhole','fSingle','fRated','fKnownDist']
+  .forEach(id => $(id).addEventListener('input', compute));
+
+// ---------- mapa
+let map = null, layer = null, mapOn = false, markerRenderer = null, fitted = '';
+
+// trasy zjazdowe (kolor = trudność) i wyciągi z OpenStreetMap
+const PISTE = {
+  novice:       ['#1565c0', 'niebieska (oślia łączka)'],
+  easy:         ['#1565c0', 'niebieska – łatwa'],
+  intermediate: ['#d32f2f', 'czerwona – średnia'],
+  advanced:     ['#111111', 'czarna – trudna'],
+  expert:       ['#111111', 'czarna – bardzo trudna'],
+  freeride:     ['#ef6c00', 'freeride / poza trasą'],
+  '':           ['#8a8a8a', 'trudność nieznana'],
+};
+const LIFT = {
+  cable_car:['kolej linowa (wagon)', 0], gondola:['gondola', 0], mixed_lift:['gondola + krzesełka', 0],
+  chair_lift:['wyciąg krzesełkowy', 0], drag_lift:['wyciąg orczykowy', 1], 't-bar':['orczyk (T)', 1],
+  'j-bar':['orczyk (J)', 1], platter:['wyciąg talerzykowy', 1], rope_tow:['wyciąg linowy', 1],
+  magic_carpet:['taśma (dywan)', 1],
+};
+const LIFT_COLOR = '#7b1fa2';
+function addSkiLayers() {
+  const SKI = DATA.ski;
+  if (!SKI) return;
+  map.createPane('ski'); map.getPane('ski').style.zIndex = 350;   // pod markerami noclegów
+  const rnd = L.canvas({pane:'ski', padding:0.3});
+  const pistes = L.layerGroup(), lifts = L.layerGroup();
+  SKI.pistes.forEach(([name, diff, pts]) => {
+    const [col, lbl] = PISTE[diff] || PISTE[''];
+    L.polyline(pts, {renderer:rnd, pane:'ski', color:col, weight:2.5, opacity:.85,
+                     dashArray: diff === 'freeride' ? '5 5' : null})
+      .bindTooltip(`${name ? esc(name)+' – ' : ''}trasa ${lbl}`, {sticky:true}).addTo(pistes);
+  });
+  SKI.lifts.forEach(([name, type, pts]) => {
+    const [lbl, surface] = LIFT[type] || [type, 0];
+    L.polyline(pts, {renderer:rnd, pane:'ski', color:LIFT_COLOR, weight:surface ? 2 : 3,
+                     dashArray: surface ? '4 4' : null})
+      .bindTooltip(`${name ? esc(name)+' – ' : ''}${lbl}`, {sticky:true}).addTo(lifts);
+  });
+  pistes.addTo(map); lifts.addTo(map);
+  // przy dużym oddaleniu (cała Austria/Włochy) trasy byłyby nieczytelną plamą - pokazujemy je od zoomu 9
+  const MINZ = 9;
+  const toggle = () => { map.getPane('ski').style.display = map.getZoom() >= MINZ ? '' : 'none';
+                         $('zoomHint').style.display = map.getZoom() >= MINZ ? 'none' : ''; };
+  map.on('zoomend', toggle);
+  L.control.layers(null, {'Trasy zjazdowe': pistes, 'Wyciągi': lifts}, {collapsed:false}).addTo(map);
+  const leg = L.control({position:'bottomleft'});
+  const line = (c, dash) => `<svg width="26" height="8"><line x1="0" y1="4" x2="26" y2="4" stroke="${c}" stroke-width="3"${dash ? ' stroke-dasharray="4 3"' : ''}/></svg>`;
+  const dot = c => `<svg width="26" height="12"><circle cx="13" cy="6" r="5" fill="${c}" stroke="#fff"/></svg>`;
+  leg.onAdd = () => {
+    const d = L.DomUtil.create('div');
+    d.style.cssText = 'background:#fff;padding:6px 9px;border-radius:6px;box-shadow:0 1px 4px #0004;font-size:12px;line-height:1.6';
+    d.innerHTML = '<b>Trasy</b><br>' +
+      `${line('#1565c0')} niebieska – łatwa<br>${line('#d32f2f')} czerwona – średnia<br>${line('#111')} czarna – trudna<br>` +
+      `${line('#ef6c00', 1)} freeride<br><b>Wyciągi</b><br>${line(LIFT_COLOR)} gondola / krzesełka<br>` +
+      `${line(LIFT_COLOR, 1)} orczyk / talerzyk / taśma<br><b>Noclegi</b> (wynik)<br>` +
+      `${dot('#1a7f4b')} ≥ 70 ${dot('#b7791f')} 55–69 ${dot('#b42318')} &lt; 55` +
+      `<div id="zoomHint" style="margin-top:4px;color:#b42318;font-weight:600">Przybliż mapę, żeby zobaczyć trasy i wyciągi</div>`;
+    return d;
+  };
+  leg.addTo(map);
+  toggle();
+}
+function drawMap() {
+  if (typeof L === 'undefined') { $('map').innerHTML = '<p style="padding:20px">Mapa wymaga połączenia z internetem (Leaflet/OpenStreetMap).</p>'; return; }
+  if (!map) {
+    map = L.map('map').setView([46.8, 11.8], 7);
+    map.createPane('noclegi'); map.getPane('noclegi').style.zIndex = 450;
+    markerRenderer = L.canvas({pane:'noclegi'});
+    // kafelki Esri (tile.openstreetmap.org i CARTO blokują strony otwierane z dysku - brak nagłówka Referer)
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
+      {maxZoom:18, attribution:'Tiles © Esri — Esri, HERE, Garmin, OpenStreetMap contributors · trasy i wyciągi © OpenStreetMap'}).addTo(map);
+    addSkiLayers();
+  }
+  if (layer) layer.remove();
+  layer = L.layerGroup().addTo(map);
+  // wszystkie oferty spełniające filtry; najlepsze rysowane na końcu, żeby były na wierzchu
+  const top = [...current].sort((a,b) => a.total - b.total).filter(p => p.lat && p.lng);
+  top.forEach(p => {
+    const col = p.total >= 70 ? '#1a7f4b' : p.total >= 55 ? '#b7791f' : '#b42318';
+    L.circleMarker([p.lat, p.lng], {renderer:markerRenderer, pane:'noclegi', radius:7, color:'#fff', weight:1.5, fillColor:col, fillOpacity:.9})
+      .bindPopup(`<b>#${p.rank} <a href="${esc(p.url)}" target="_blank">${esc(p.name)}</a></b><br>${esc(p.city)}<br>` +
+                 `${CUR} ${fmt0.format(p.price)}${RATE ? ` (${fmt0.format(p.pricePln)} zł, ${fmt0.format(p.ppPln)} zł/os.)` : ''} · ocena ${p.rating ? fmt1.format(p.rating) : '–'} · ` +
+                 `wyciąg ${p.ski_m == null ? '?' : (p.ski_src === 'osm' ? '~' : '')+fmt0.format(p.ski_m)+' m'}<br>Wynik: <b>${fmt0.format(p.total)}</b>`)
+      .addTo(layer);
+  });
+  // dopasowanie widoku tylko przy zmianie kraju/ośrodka, nie przy każdym ruchu suwaka
+  const key = $('fCountry').value + '|' + $('fArea').value;
+  if (top.length && key !== fitted) { map.fitBounds(L.latLngBounds(top.map(p => [p.lat, p.lng])).pad(0.1)); fitted = key; }
+}
+$('tabTable').onclick = () => { mapOn = false; $('viewTable').style.display=''; $('viewMap').style.display='none';
+  $('tabTable').classList.add('on'); $('tabMap').classList.remove('on'); };
+$('tabMap').onclick = () => { mapOn = true; $('viewTable').style.display='none'; $('viewMap').style.display='';
+  $('tabMap').classList.add('on'); $('tabTable').classList.remove('on'); drawMap(); setTimeout(() => map && map.invalidateSize(), 50); };
+
+compute();
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</body>
+</html>
